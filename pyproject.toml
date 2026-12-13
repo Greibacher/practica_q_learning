@@ -1,0 +1,12 @@
+[tool.ruff]
+line-length = 79
+target-version = "py312"
+
+[tool.ruff.lint]
+select = [
+    "E",   # Errores de estilo PEP 8
+    "F",   # Errores detectables (Pyflakes)
+    "W",   # Advertencias de estilo
+    "I",   # Orden de imports
+    "UP",  # Modernización de Python
+]
